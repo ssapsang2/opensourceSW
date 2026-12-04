@@ -1,0 +1,4 @@
+변경 날짜: 2026년 12월  4일 금요일 20시 29분 34초 KST
+변경 명령: chmod 500 private.sh
+변경 후 권한:
+-r-x------  1 parksangah  staff  29 12월  4 20:27 private.sh
